@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín?</title>
+
+    <!-- Conecta el diseño -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Música (no suena hasta que ella toque "Sí") -->
+    <audio id="music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Corazones decorativos -->
+    <div class="hearts"></div>
+
+    <!-- Tarjeta -->
+    <div class="card">
+
+        <div class="dedicatoria">
+            <p><strong>De:</strong> Saul</p>
+            <p><strong>Para:</strong> Sarahi 💖</p>
+        </div>
+
+        <h1>Para ti ❤️</h1>
+
+        <p>
+            Desde aquel día en que me robaste un beso y pude ver tus ojitos brillar,
+            me prometí que esos ojitos nunca perdieran su brillo.
+        </p>
+
+        <p class="question">¿Te gustaría ser mi San Valentín?</p>
+
+        <div class="buttons">
+            <button id="yes">Sí 💖</button>
+            <button id="no">No 🙈</button>
+        </div>
+
+        <!-- Parte final (sale después del Sí) -->
+        <div id="final" class="hidden">
+            <img src="foto.jpg" alt="Nosotros">
+            <p class="final-text">
+                Gracias por existir y por hacer mi vida más bonita.
+                <br><br>
+                — Con amor, Saúl ❤️
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Conecta la lógica -->
+    <script src="script.js"></script>
+
+</body>
+</html>
